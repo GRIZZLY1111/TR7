@@ -1,0 +1,108 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\st310-08\\Desktop\\\u0421\u043E\u043B\u0438\u0445\u043E\u0432\\TR7-main\\TRPO7\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EAFC6722-B775-4BFE-84FE-93DA27E14C28}|TRPO7\\TRPO7.csproj|c:\\users\\st310-08\\desktop\\\u0441\u043E\u043B\u0438\u0445\u043E\u0432\\tr7-main\\trpo7\\trpo7\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAFC6722-B775-4BFE-84FE-93DA27E14C28}|TRPO7\\TRPO7.csproj|solutionrelative:trpo7\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAFC6722-B775-4BFE-84FE-93DA27E14C28}|TRPO7\\TRPO7.csproj|c:\\users\\st310-08\\desktop\\\u0441\u043E\u043B\u0438\u0445\u043E\u0432\\tr7-main\\trpo7\\trpo7\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{EAFC6722-B775-4BFE-84FE-93DA27E14C28}|TRPO7\\TRPO7.csproj|solutionrelative:trpo7\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAFC6722-B775-4BFE-84FE-93DA27E14C28}|TRPO7\\TRPO7.csproj|c:\\users\\st310-08\\desktop\\\u0441\u043E\u043B\u0438\u0445\u043E\u0432\\tr7-main\\trpo7\\trpo7\\pacient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAFC6722-B775-4BFE-84FE-93DA27E14C28}|TRPO7\\TRPO7.csproj|solutionrelative:trpo7\\pacient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAFC6722-B775-4BFE-84FE-93DA27E14C28}|TRPO7\\TRPO7.csproj|c:\\users\\st310-08\\desktop\\\u0441\u043E\u043B\u0438\u0445\u043E\u0432\\tr7-main\\trpo7\\trpo7\\kolvo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAFC6722-B775-4BFE-84FE-93DA27E14C28}|TRPO7\\TRPO7.csproj|solutionrelative:trpo7\\kolvo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAFC6722-B775-4BFE-84FE-93DA27E14C28}|TRPO7\\TRPO7.csproj|c:\\users\\st310-08\\desktop\\\u0441\u043E\u043B\u0438\u0445\u043E\u0432\\tr7-main\\trpo7\\trpo7\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAFC6722-B775-4BFE-84FE-93DA27E14C28}|TRPO7\\TRPO7.csproj|solutionrelative:trpo7\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Kolvo.cs",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Desktop\\\u0421\u043E\u043B\u0438\u0445\u043E\u0432\\TR7-main\\TRPO7\\TRPO7\\Kolvo.cs",
+              "RelativeDocumentMoniker": "TRPO7\\Kolvo.cs",
+              "ToolTip": "C:\\Users\\st310-08\\Desktop\\\u0421\u043E\u043B\u0438\u0445\u043E\u0432\\TR7-main\\TRPO7\\TRPO7\\Kolvo.cs",
+              "RelativeToolTip": "TRPO7\\Kolvo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T08:01:13.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Pacient.cs",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Desktop\\\u0421\u043E\u043B\u0438\u0445\u043E\u0432\\TR7-main\\TRPO7\\TRPO7\\Pacient.cs",
+              "RelativeDocumentMoniker": "TRPO7\\Pacient.cs",
+              "ToolTip": "C:\\Users\\st310-08\\Desktop\\\u0421\u043E\u043B\u0438\u0445\u043E\u0432\\TR7-main\\TRPO7\\TRPO7\\Pacient.cs",
+              "RelativeToolTip": "TRPO7\\Pacient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T08:36:32.006Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Doctor.cs",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Desktop\\\u0421\u043E\u043B\u0438\u0445\u043E\u0432\\TR7-main\\TRPO7\\TRPO7\\Doctor.cs",
+              "RelativeDocumentMoniker": "TRPO7\\Doctor.cs",
+              "ToolTip": "C:\\Users\\st310-08\\Desktop\\\u0421\u043E\u043B\u0438\u0445\u043E\u0432\\TR7-main\\TRPO7\\TRPO7\\Doctor.cs",
+              "RelativeToolTip": "TRPO7\\Doctor.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAoAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T05:52:58.836Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Desktop\\\u0421\u043E\u043B\u0438\u0445\u043E\u0432\\TR7-main\\TRPO7\\TRPO7\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "TRPO7\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\st310-08\\Desktop\\\u0421\u043E\u043B\u0438\u0445\u043E\u0432\\TR7-main\\TRPO7\\TRPO7\\MainWindow.xaml",
+              "RelativeToolTip": "TRPO7\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-22T05:46:58.814Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Desktop\\\u0421\u043E\u043B\u0438\u0445\u043E\u0432\\TR7-main\\TRPO7\\TRPO7\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "TRPO7\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\st310-08\\Desktop\\\u0421\u043E\u043B\u0438\u0445\u043E\u0432\\TR7-main\\TRPO7\\TRPO7\\MainWindow.xaml.cs",
+              "RelativeToolTip": "TRPO7\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T05:46:57.405Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
