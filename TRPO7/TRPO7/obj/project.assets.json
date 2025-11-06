@@ -8,23 +8,23 @@
     "net8.0-windows7.0": []
   },
   "packageFolders": {
-    "C:\\Users\\st310-08\\.nuget\\packages\\": {},
+    "C:\\Users\\admin\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\st310-08\\Desktop\\Солихов\\TR7-main\\TRPO7\\TRPO7\\TRPO7.csproj",
+      "projectUniqueName": "C:\\Users\\admin\\OneDrive\\Рабочий стол\\TRPO\\TR7-main\\TRPO7\\TRPO7\\TRPO7.csproj",
       "projectName": "TRPO7",
-      "projectPath": "C:\\Users\\st310-08\\Desktop\\Солихов\\TR7-main\\TRPO7\\TRPO7\\TRPO7.csproj",
-      "packagesPath": "C:\\Users\\st310-08\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\st310-08\\Desktop\\Солихов\\TR7-main\\TRPO7\\TRPO7\\obj\\",
+      "projectPath": "C:\\Users\\admin\\OneDrive\\Рабочий стол\\TRPO\\TR7-main\\TRPO7\\TRPO7\\TRPO7.csproj",
+      "packagesPath": "C:\\Users\\admin\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\admin\\OneDrive\\Рабочий стол\\TRPO\\TR7-main\\TRPO7\\TRPO7\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\st310-08\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\admin\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -76,7 +76,7 @@
             "privateAssets": "none"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

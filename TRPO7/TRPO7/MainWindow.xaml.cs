@@ -42,6 +42,9 @@ namespace TRPO7
             DataContext = this;
             UpdateCounts();
         }
+
+        bool t=false;
+
         private void RegisterButton_Click(object sender, RoutedEventArgs e)
         {
             if (string.IsNullOrWhiteSpace(ReadDoctor.LastName) ||
@@ -96,6 +99,7 @@ namespace TRPO7
                 CurrentDoctor.MiddleName = doctor.MiddleName;
                 CurrentDoctor.Specialisation = doctor.Specialisation;
                 CurrentDoctor.Password = doctor.Password;
+                t = true;
                 MessageBox.Show("Успешный вход!");
                 UpdateCounts();
             }
@@ -107,6 +111,11 @@ namespace TRPO7
 
         private void SearchButton_Click(object sender, RoutedEventArgs e)
         {
+            if (t == false)
+            {
+                MessageBox.Show("Ошибка! Вы не вошли в свой аккаунт! Для использования этой функции вы должны быть зарегистрированы");
+                return;
+            }
             if (LoginPacient.ID == 0)
             {
                 MessageBox.Show("Введите ID");
@@ -130,8 +139,37 @@ namespace TRPO7
             MessageBox.Show("Пациент найден!");
         }
 
+        private void SbrosButton_Click(object sender, RoutedEventArgs e)
+        {
+            if (t == false)
+            {
+                MessageBox.Show("Ошибка! Вы не вошли в свой аккаунт! Для использования этой функции вы должны быть зарегистрированы");
+                return;
+            }
+            string filePath = $"P_{IzmeneniePacient.ID}.txt";
+            if (!File.Exists(filePath))
+            {
+                MessageBox.Show("Сброс не может быть произведен пациент не найден");
+                return;
+            }
+            var json = File.ReadAllText(filePath);
+            var pacient = JsonSerializer.Deserialize<Pacient>(json);
+            IzmeneniePacient.LastName = pacient.LastName;
+            IzmeneniePacient.Name = pacient.Name;
+            IzmeneniePacient.MiddleName = pacient.MiddleName;
+            IzmeneniePacient.Birthday = pacient.Birthday;
+            IzmeneniePacient.Diagnosis = pacient.Diagnosis;
+            IzmeneniePacient.Recomendations = pacient.Recomendations;
+            MessageBox.Show("Все не сохранененные изменения успешно сброшены");
+        }
+
         private void AddPacientButton_Click(object sender, RoutedEventArgs e)
         {
+            if (t == false)
+            {
+                MessageBox.Show("Ошибка! Вы не вошли в свой аккаунт! Для использования этой функции вы должны быть зарегистрированы");
+                return;
+            }
             if (string.IsNullOrWhiteSpace(AddPacient.LastName) ||
                 string.IsNullOrWhiteSpace(AddPacient.Name) ||
                 string.IsNullOrWhiteSpace(AddPacient.MiddleName) ||
@@ -142,13 +180,19 @@ namespace TRPO7
                 return;
             }
             AddPacient.ID = GenerateUniquePacientId();
+            MessageBox.Show($"{AddPacient.Birthday}");
             var jsonString = JsonSerializer.Serialize(AddPacient);
             File.WriteAllText($"P_{AddPacient.ID}.txt", jsonString);
-            MessageBox.Show($"Добавление успешно завершена!\nID пациента: {AddPacient.ID}");
+            MessageBox.Show($"Добавление успешно завершено!\nID пациента: {AddPacient.ID}");
         }
 
         private void IzmeneniePacientButton_Click(object sender, RoutedEventArgs e)
         {
+            if (t == false)
+            {
+                MessageBox.Show("Ошибка! Вы не вошли в свой аккаунт! Для использования этой функции вы должны быть зарегистрированы");
+                return;
+            }
             if (string.IsNullOrWhiteSpace(IzmeneniePacient.LastName) ||
                 string.IsNullOrWhiteSpace(IzmeneniePacient.Name) ||
                 string.IsNullOrWhiteSpace(IzmeneniePacient.MiddleName) ||
@@ -160,7 +204,7 @@ namespace TRPO7
             }
             var jsonString = JsonSerializer.Serialize(IzmeneniePacient);
             File.WriteAllText($"P_{IzmeneniePacient.ID}.txt", jsonString);
-            MessageBox.Show($"Добавление успешно завершена!\nID пациента: {IzmeneniePacient.ID}");
+            MessageBox.Show($"Изменение успешно завершено!");
         }
 
         private int GenerateUniqueDoctorId()
@@ -181,7 +225,7 @@ namespace TRPO7
             do
             {
                 id = rnd.Next(1000000, 9999999);
-            } while (File.Exists($"D_{id}.txt"));
+            } while (File.Exists($"P_{id}.txt"));
             return id;
         }
 

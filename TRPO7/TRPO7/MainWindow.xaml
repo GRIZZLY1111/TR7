@@ -13,10 +13,10 @@
             <ColumnDefinition Width="*"/>
         </Grid.ColumnDefinitions>
         <Grid.RowDefinitions>
-            <RowDefinition Height="60"/>
+            <RowDefinition Height="70"/>
             <RowDefinition Height="130"/>
-            <RowDefinition Height="90"/>
-            <RowDefinition Height="185"/>
+            <RowDefinition Height="95"/>
+            <RowDefinition Height="170"/>
             <RowDefinition Height="*"/>
         </Grid.RowDefinitions>
         <Border BorderBrush="Black" BorderThickness="1" Width="310" Grid.Column="0" Grid.RowSpan="2" Grid.Row="0" Margin="5">
@@ -28,7 +28,7 @@
                     <Label Content="Специальность:"/>
                     <Label Content="Пароль:"/>
                     <Label Content="Подтверждение пароля:"/>
-                    <Button Click="RegisterButton_Click" Content="Зарегистрироваться"/>
+                    <Button Click="RegisterButton_Click" Content="Зарегистрироваться"  Margin="4"/>
                 </StackPanel>
                 <StackPanel>
                     <TextBox Text="{Binding ReadDoctor.Name}" Margin="4" Width="150px"/>
@@ -45,7 +45,7 @@
                 <StackPanel>
                     <Label Content="Введите свой ID:"/>
                     <Label Content="Введите пароль:"/>
-                    <Button Click="LoginButton_Click" Content="Войти"/>
+                    <Button Click="LoginButton_Click" Content="Войти" Margin="4"/>
                 </StackPanel>
                 <StackPanel>
                     <TextBox Text="{Binding LoginDoctor.ID}" Margin="4" Width="200px"/>
@@ -87,7 +87,7 @@
             <StackPanel Orientation="Horizontal">
                 <StackPanel>
                     <Label Content="Введите ID пациента:"/>
-                    <Button Click="SearchButton_Click" Content="Найти"/>
+                    <Button Click="SearchButton_Click" Content="Найти" Margin="4"/>
                 </StackPanel>
                 <StackPanel>
                     <TextBox Margin="4" Text="{Binding LoginPacient.ID}" Width="135px"/>
@@ -106,7 +106,7 @@
                 </StackPanel>
             </StackPanel>
         </Border>
-        <Border Grid.Column="2" Grid.Row="0" BorderBrush="Black" BorderThickness="1" Margin="5" Grid.RowSpan="3">
+        <Border Grid.Column="2" Grid.Row="0" BorderBrush="Black" BorderThickness="1" Margin="5" Grid.RowSpan="2">
             <StackPanel Orientation="Horizontal">
                 <StackPanel>
                     <Label Content="Фамилия пациента"/>
@@ -115,19 +115,19 @@
                     <Label Content="Дата рождения:"/>
                     <Label Content="Диагноз:"/>
                     <Label Content="Рекомендации:"/>
-                    <Button Click="AddPacientButton_Click" Content="Добавить"/>
+                    <Button Click="AddPacientButton_Click" Content="Добавить" Margin="4"/>
                 </StackPanel>
                 <StackPanel>
                     <TextBox Text="{Binding AddPacient.LastName}" Margin="4" Width="150px"/>
                     <TextBox Text="{Binding AddPacient.Name}" Margin="4" Width="150px"/>
                     <TextBox Text="{Binding AddPacient.MiddleName}" Margin="4" Width="150px"/>
-                    <DatePicker Text="{Binding AddPacient.Birthday}" Margin="1" Width="150"/>
+                    <DatePicker SelectedDate="{Binding AddPacient.Birthday}" Margin="1" Width="150"/>
                     <TextBox Text="{Binding AddPacient.Diagnosis}" Margin="4" Width="150px"/>
                     <TextBox Text="{Binding AddPacient.Recomendations}" Margin="4" Width="150px"/>
                 </StackPanel>
             </StackPanel>
         </Border>
-        <Border Grid.Column="2" Grid.Row="3" BorderBrush="Black" BorderThickness="1" Margin="5">
+        <Border Grid.Column="2" Grid.Row="2" Grid.RowSpan="2" BorderBrush="Black" BorderThickness="1" Margin="5">
             <StackPanel Orientation="Horizontal">
                 <StackPanel>
                     <Label Content="Фамилия пациента"/>
@@ -136,13 +136,14 @@
                     <Label Content="Дата рождения:"/>
                     <Label Content="Диагноз:"/>
                     <Label Content="Рекомендации:"/>
-                    <Button Click="IzmeneniePacientButton_Click" Content="Изменить"/>
+                    <Button Click="IzmeneniePacientButton_Click" Content="Изменить" Margin="4"/>
+                    <Button Click="SbrosButton_Click" Content="Сбросить" Margin="4"/>
                 </StackPanel>
                 <StackPanel>
                     <TextBox Text="{Binding IzmeneniePacient.LastName}" Margin="4" Width="150px"/>
                     <TextBox Text="{Binding IzmeneniePacient.Name}" Margin="4" Width="150px"/>
                     <TextBox Text="{Binding IzmeneniePacient.MiddleName}" Margin="4" Width="150px"/>
-                    <DatePicker Text="{Binding IzmeneniePacient.Birthday}" Margin="1" Width="150"/>
+                    <DatePicker SelectedDate="{Binding IzmeneniePacient.Birthday}" Margin="1" Width="150"/>
                     <TextBox Text="{Binding IzmeneniePacient.Diagnosis}" Margin="4" Width="150px"/>
                     <TextBox Text="{Binding IzmeneniePacient.Recomendations}" Margin="4" Width="150px"/>
                 </StackPanel>
